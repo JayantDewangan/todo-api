@@ -25,5 +25,5 @@ app.get('/', (req, res) => {
 app.use('/tasks',taskRouter);
 
 app.listen(PORT, ()=>{
-    console.log(`Server is up running on port PORT and http://localhost:${PORT}`);
+    console.log(`Server is up running on port ${PORT} and http://localhost:${PORT}`);
 });
